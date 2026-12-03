@@ -1,0 +1,197 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;title&gt;Student Success Hub&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;!-- Favicon --&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;link rel="icon" type="image/png" href="images/favicon.png"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;style&gt;</span></p>
+<p class="p1"><span class="s1">        :root {</span></p>
+<p class="p1"><span class="s1">            --primary: #4F46E5;</span></p>
+<p class="p1"><span class="s1">            --background: #ffffff;</span></p>
+<p class="p1"><span class="s1">            --text: #222222;</span></p>
+<p class="p1"><span class="s1">            --card: #f4f4f4;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        @media (prefers-color-scheme: dark) {</span></p>
+<p class="p1"><span class="s1">            :root {</span></p>
+<p class="p1"><span class="s1">                --background: #121212;</span></p>
+<p class="p1"><span class="s1">                --text: #f0f0f0;</span></p>
+<p class="p1"><span class="s1">                --card: #1f1f1f;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        * {</span></p>
+<p class="p1"><span class="s1">            margin: 0;</span></p>
+<p class="p1"><span class="s1">            padding: 0;</span></p>
+<p class="p1"><span class="s1">            box-sizing: border-box;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        body {</span></p>
+<p class="p1"><span class="s1">            font-family: Arial, Helvetica, sans-serif;</span></p>
+<p class="p1"><span class="s1">            background-color: var(--background);</span></p>
+<p class="p1"><span class="s1">            color: var(--text);</span></p>
+<p class="p1"><span class="s1">            line-height: 1.6;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        header {</span></p>
+<p class="p1"><span class="s1">            background: var(--primary);</span></p>
+<p class="p1"><span class="s1">            color: white;</span></p>
+<p class="p1"><span class="s1">            padding: 2rem;</span></p>
+<p class="p1"><span class="s1">            text-align: center;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        nav {</span></p>
+<p class="p1"><span class="s1">            margin-top: 1rem;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        nav a {</span></p>
+<p class="p1"><span class="s1">            color: white;</span></p>
+<p class="p1"><span class="s1">            margin: 0 15px;</span></p>
+<p class="p1"><span class="s1">            text-decoration: none;</span></p>
+<p class="p1"><span class="s1">            font-weight: bold;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .container {</span></p>
+<p class="p1"><span class="s1">            max-width: 1200px;</span></p>
+<p class="p1"><span class="s1">            margin: auto;</span></p>
+<p class="p1"><span class="s1">            padding: 2rem;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .hero {</span></p>
+<p class="p1"><span class="s1">            display: flex;</span></p>
+<p class="p1"><span class="s1">            gap: 2rem;</span></p>
+<p class="p1"><span class="s1">            align-items: center;</span></p>
+<p class="p1"><span class="s1">            margin-bottom: 3rem;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .hero img {</span></p>
+<p class="p1"><span class="s1">            width: 50%;</span></p>
+<p class="p1"><span class="s1">            border-radius: 10px;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .hero-text {</span></p>
+<p class="p1"><span class="s1">            flex: 1;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        .card {</span></p>
+<p class="p1"><span class="s1">            background: var(--card);</span></p>
+<p class="p1"><span class="s1">            padding: 1.5rem;</span></p>
+<p class="p1"><span class="s1">            margin: 1rem 0;</span></p>
+<p class="p1"><span class="s1">            border-radius: 10px;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        footer {</span></p>
+<p class="p1"><span class="s1">            text-align: center;</span></p>
+<p class="p1"><span class="s1">            padding: 2rem;</span></p>
+<p class="p1"><span class="s1">            background: var(--primary);</span></p>
+<p class="p1"><span class="s1">            color: white;</span></p>
+<p class="p1"><span class="s1">            margin-top: 2rem;</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        @media (max-width: 768px) {</span></p>
+<p class="p1"><span class="s1">            .hero {</span></p>
+<p class="p1"><span class="s1">                flex-direction: column;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            .hero img {</span></p>
+<p class="p1"><span class="s1">                width: 100%;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">        }</span></p>
+<p class="p1"><span class="s1">    &lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;header&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;h1&gt;Student Success Hub&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;p&gt;Resources, tips, and inspiration for academic achievement.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;nav&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;a href="about.html"&gt;About&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;a href="contact.html"&gt;Contact&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/nav&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="container"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;section class="hero"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;img src="images/campus.jpg" alt="University campus"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;div class="hero-text"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h2&gt;Welcome to Student Success Hub&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;p&gt;</span></p>
+<p class="p1"><span class="s1">                This website provides useful information for students who want</span></p>
+<p class="p1"><span class="s1">                to improve their academic performance, build strong study habits,</span></p>
+<p class="p1"><span class="s1">                and participate in campus activities.</span></p>
+<p class="p1"><span class="s1">            &lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            &lt;p&gt;</span></p>
+<p class="p1"><span class="s1">                Whether you are a first-year student or preparing for graduation,</span></p>
+<p class="p1"><span class="s1">                you can find practical advice and resources to help you succeed.</span></p>
+<p class="p1"><span class="s1">            &lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;section class="card"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;h2&gt;Study Effectively&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;p&gt;</span></p>
+<p class="p1"><span class="s1">            Successful students create a study schedule, review notes regularly,</span></p>
+<p class="p1"><span class="s1">            and break large assignments into smaller tasks. Consistent effort</span></p>
+<p class="p1"><span class="s1">            often leads to better results than last-minute cramming.</span></p>
+<p class="p1"><span class="s1">        &lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;section class="card"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;h2&gt;Get Involved&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;p&gt;</span></p>
+<p class="p1"><span class="s1">            Joining clubs, organizations, and volunteer opportunities can help</span></p>
+<p class="p1"><span class="s1">            you develop leadership skills, meet new friends, and gain valuable</span></p>
+<p class="p1"><span class="s1">            experience outside the classroom.</span></p>
+<p class="p1"><span class="s1">        &lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">    &lt;section class="card"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;h2&gt;Useful Resources&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;ul&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;li&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;a href="https://www.khanacademy.org" target="_blank"&gt;</span></p>
+<p class="p1"><span class="s1">                    Khan Academy</span></p>
+<p class="p1"><span class="s1">                &lt;/a&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;li&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;a href="https://www.coursera.org" target="_blank"&gt;</span></p>
+<p class="p1"><span class="s1">                    Coursera</span></p>
+<p class="p1"><span class="s1">                &lt;/a&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/li&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;footer&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;p&gt;&amp;copy; 2026 Student Success Hub. All rights reserved.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/footer&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
